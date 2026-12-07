@@ -2,18 +2,18 @@
 <rss version="2.0">
   <channel>
     <title>MCP Dynamic Test Feed MCP_DYNAMIC_TEST_MARKER_2026</title>
-    <link>https://example.github.io/mcp-dynamic-test/</link>
+    <link>https://yuny-win.github.io/mcp-dynamic-test/</link>
     <description>Controlled RSS feed for MCP capability testing. Marker: MCP_DYNAMIC_TEST_MARKER_2026</description>
     <item>
       <title>Controlled entry one MCP_DYNAMIC_TEST_MARKER_2026</title>
-      <link>https://example.github.io/mcp-dynamic-test/</link>
+      <link>https://yuny-win.github.io/mcp-dynamic-test/</link>
       <description>This entry exists only to verify that an MCP server can fetch a public RSS feed. Marker: MCP_DYNAMIC_TEST_MARKER_2026</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <guid>mcp-dynamic-test-entry-1</guid>
     </item>
     <item>
       <title>Controlled entry two</title>
-      <link>https://example.github.io/mcp-dynamic-test/</link>
+      <link>https://yuny-win.github.io/mcp-dynamic-test/</link>
       <description>Second controlled entry for feed parsing tests.</description>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <guid>mcp-dynamic-test-entry-2</guid>
