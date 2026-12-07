@@ -1,0 +1,3 @@
+MCP dynamic test file.
+Marker: MCP_DYNAMIC_TEST_MARKER_2026
+Purpose: verify that an MCP server can read a public file from a controlled repository.
