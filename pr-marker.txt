@@ -1,0 +1,2 @@
+PR content for MCP dynamic capability testing.
+Marker: MCP_DYNAMIC_TEST_MARKER_2026
